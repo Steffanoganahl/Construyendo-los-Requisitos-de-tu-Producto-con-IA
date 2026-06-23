@@ -1,7 +1,7 @@
 [Uploading README(MVP).md…]()
 # Analizador de CV con IA
 
-Proyecto MVP desarrollado como entregable del bootcamp de Data Science & Machine Learning en **4Geeks Academy** (Junio 2026).
+
 
 ## Descripción
 
